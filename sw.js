@@ -2,7 +2,7 @@
 const CACHE = 'cobrinha-v1';
 const FILES = [
   './', 'style.css', 'manifest.webmanifest', 'icons/icon-192.png',
-  'js/main.js', 'js/engine.js', 'js/lcd.js', 'js/pixels.js', 'js/handset.js', 'js/sound.js',
+  'js/main.js', 'js/engine.js', 'js/lcd.js', 'js/snake.js', 'js/pixels.js', 'js/handset.js', 'js/sound.js',
 ];
 
 self.addEventListener('install', (e) => {

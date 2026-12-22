@@ -2,7 +2,7 @@
 
 export const COLS = 20;
 export const ROWS = 14;
-export const START_LENGTH = 4;
+export const START_LENGTH = 5;
 export const FOODS_PER_BONUS = 5;
 export const BONUS_TICKS = 35;
 export const BONUS_KINDS = 5;
@@ -99,12 +99,13 @@ export class Game {
     this.queue = [];
     // A cabeça é o primeiro item. "fat" marca o pedaço que engoliu comida.
     this.snake = Array.from({ length: START_LENGTH }, (_, i) => ({
-      x: 1 + START_LENGTH - i,
+      x: START_LENGTH - i,
       y: 3,
       fat: false,
     }));
     this.score = 0;
     this.eaten = 0;
+    this.steps = 0;
     this.bonus = null;
     this.grace = false;
     this.over = false;
@@ -204,6 +205,7 @@ export class Game {
       return 'die';
     }
     this.grace = false;
+    this.steps++;
 
     const ateFood = !!this.food && same(next, this.food);
     const ateBonus = this.onBonus(next);
