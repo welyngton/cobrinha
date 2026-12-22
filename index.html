@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Cobrinha</title>
+  <meta name="description" content="O jogo da cobrinha dos celulares antigos, em pixel art, para celular, tablet e computador.">
+  <meta name="theme-color" content="#223b69">
+  <meta property="og:title" content="Cobrinha">
+  <meta property="og:description" content="O jogo da cobrinha dos celulares antigos, em pixel art.">
+  <meta name="apple-mobile-web-app-title" content="Cobrinha">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="stage">
+    <h1 class="hidden">Cobrinha</h1>
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <canvas id="lcd" role="img" aria-label="Visor do jogo"></canvas>
+    <div id="keys">
+      <button type="button" data-key="menu" aria-label="Menu"><canvas></canvas></button>
+      <button type="button" data-key="pause" aria-label="Pausa"><canvas></canvas></button>
+      <button type="button" data-key="k1" aria-label="1, cima ou esquerda"><canvas></canvas></button>
+      <button type="button" data-key="k2" aria-label="Cima"><canvas></canvas></button>
+      <button type="button" data-key="k3" aria-label="3, cima ou direita"><canvas></canvas></button>
+      <button type="button" data-key="k4" aria-label="Esquerda"><canvas></canvas></button>
+      <button type="button" data-key="k5" aria-label="OK"><canvas></canvas></button>
+      <button type="button" data-key="k6" aria-label="Direita"><canvas></canvas></button>
+      <button type="button" data-key="k7" aria-label="7, baixo ou esquerda"><canvas></canvas></button>
+      <button type="button" data-key="k8" aria-label="Baixo"><canvas></canvas></button>
+      <button type="button" data-key="k9" aria-label="9, baixo ou direita"><canvas></canvas></button>
+    </div>
+    <p id="status" class="hidden" role="status"></p>
+    <noscript>Ative o JavaScript para jogar.</noscript>
+  </main>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
